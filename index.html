@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shoaib Bhatti - A passionate developer and programmer with expertise in web development, software engineering, and programming.">
+<meta name="keywords" content="Shoaib Bhatti, Developer, Programmer, Web Development, Software Engineer, Portfolio">
+<meta name="author" content="Shoaib Bhatti">
+<title>Shoaib Bhatti</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico">
+</head>
+<body>
+<header>
+  <div class="nav-inner">
+    <div class="nav-brand"><span class="dot"></span> shoaib@portfolio:~</div>
+    <nav class="nav-links">
+      <a href="javascript:void(0)" data-scroll="about">about</a>
+      <a href="javascript:void(0)" data-scroll="skills">skills</a>
+      <a href="javascript:void(0)" data-scroll="contact">contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="avatar-wrap">
+    <div class="avatar-ring"></div>
+    <div class="avatar-circle">
+      <img src="profile.jpg" alt="Shoaib Bhatti" class="avatar-img" id="avatarImg">
+      <div class="avatar-fallback" id="avatarFallback">SB</div>
+    </div>
+  </div>
+  <div class="avatar-tag">[<span class="live">ID_VERIFIED</span>] shoaib_bhatti.jpg</div>
+  <div class="term-window">
+    <div class="term-bar">
+      <span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span>
+      <span class="term-title">bash — init.sh</span>
+    </div>
+    <div class="term-body" id="termBody"></div>
+  </div>
+ <h1 class="hero-name" id="heroName">SHOAIB <span>BHATTI</span></h1>
+  <div class="hero-role" id="heroRole">DEVELOPER · PROGRAMMER · BUILDER</div>
+
+  <div class="hero-actions" id="heroActions">
+    <a href="javascript:void(0)" data-scroll="contact" class="btn btn-primary">get_in_touch()</a>
+    <a href="javascript:void(0)" data-scroll="skills" class="btn btn-ghost">view --skills</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-tag">whoami</div>
+  <h2>About Me</h2>
+  <div class="about-grid">
+    <div class="about-text">
+      <p>I'm <strong>Shoaib Bhatti</strong>, a developer and programmer who enjoys building things from the ground up — from clean front-end interfaces to small full-stack experiments.</p>
+      <p>I care about <strong>clarity in code and clarity in design</strong>. Whether it's a UI, a database schema, or a script that automates something tedious, I like understanding how each layer of a system actually works.</p>
+      <p>Currently exploring new tools, sharpening fundamentals, and always open to interesting collaborations.</p>
+    </div>
+    <div class="sysinfo">
+      <div class="row"><span>user</span><span>shoaib_bhatti</span></div>
+      <div class="row"><span>role</span><span>developer</span></div>
+      <div class="row"><span>location</span><span>pakistan</span></div>
+      <div class="row"><span>status</span><span class="status-live">available</span></div>
+      <div class="row"><span>focus</span><span>web / systems</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-tag">scan --skills</div>
+  <h2>Skills</h2>
+  <div class="scan-list" id="scanList">
+    <div class="scan-row">
+      <span class="scan-status">98%</span>
+      <div>
+        <div class="scan-name">Web Development</div>
+        <div class="scan-sub">HTML · CSS · JavaScript</div>
+      </div>
+      <div class="bar-track"><div class="bar-fill" data-width="92%"></div></div>
+    </div>
+    <div class="scan-row blue">
+      <span class="scan-status">—</span>
+      <div>
+        <div class="scan-name">Software Engineering</div>
+        <div class="scan-sub">Architecture &amp; problem solving</div>
+      </div>
+      <div class="bar-track"><div class="bar-fill" data-width="80%"></div></div>
+    </div>
+    <div class="scan-row">
+      <span class="scan-status">—</span>
+      <div>
+        <div class="scan-name">Programming</div>
+        <div class="scan-sub">Python · Java · C++</div>
+      </div>
+      <div class="bar-track"><div class="bar-fill" data-width="85%"></div></div>
+    </div>
+    <div class="scan-row blue">
+      <span class="scan-status">—</span>
+      <div>
+        <div class="scan-name">Database Management</div>
+        <div class="scan-sub">SQL · MongoDB</div>
+      </div>
+      <div class="bar-track"><div class="bar-fill" data-width="78%"></div></div>
+    </div>
+    <div class="scan-row">
+      <span class="scan-status">—</span>
+      <div>
+        <div class="scan-name">UI / UX Design</div>
+        <div class="scan-sub">Interfaces &amp; interaction</div>
+      </div>
+      <div class="bar-track"><div class="bar-fill" data-width="88%"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-tag">connect</div>
+  <h2>Contact Me</h2>
+  <div class="contact-box">
+    <div class="line"><span class="prompt">$</span> ./contact --send</div>
+    <div class="line">Feel free to reach out for collaborations or inquiries.</div>
+    <a class="contact-email" href="mailto:shoaibbhatti696696@gmail.com">
+      shoaibbhatti696696@gmail.com
+    </a>
+    <div class="copy-note">click to open your mail client</div>
+  </div>
+</section>
+
+<footer>
+  // © 2026 Shoaib Bhatti. All rights reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
