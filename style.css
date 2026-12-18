@@ -428,3 +428,13 @@ footer{
   outline:2px solid var(--blue);
   outline-offset:3px;
 }
+
+
+/* ---------- PROFESSIONAL IDENTITY ---------- */
+.founder-line{ text-align:center; margin-top:12px; color:var(--text-muted); font-family:var(--sans); font-size:14px; }
+.founder-line strong{ color:var(--green); font-family:var(--mono); font-weight:600; }
+.social-links{ display:flex; justify-content:center; gap:22px; margin-top:22px; font-family:var(--mono); font-size:13px; color:var(--text-muted); }
+.social-links a{ color:var(--blue); border-bottom:1px solid var(--blue-dim); padding-bottom:3px; }
+.social-links a:hover{ color:var(--green); border-color:var(--green-dim); }
+.about-text a{ color:var(--blue); text-decoration:underline; text-underline-offset:3px; }
+@media(max-width:480px){ .social-links{ gap:18px; font-size:12px; } .founder-line{ font-size:13px; } }
